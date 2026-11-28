@@ -71,20 +71,6 @@ Example extraction output:
 DATA : HELLO
 ```
 
-## File layout
-
-```text
-main.c                         C source code
-output/main.exe                Prebuilt executable
-output/image.bmp               Example cover image
-output/image2.bmp              Additional example image
-output/HideIMG.bmp             Example encoded output
-output/HideIMG generated image.bmp
-                               Example encoded image
-logo.png                       Project/brand image
-linkedinP1.png                 Project-related image
-linkedinP2.png                 Project-related image
-```
 
 ## Input and output format
 
